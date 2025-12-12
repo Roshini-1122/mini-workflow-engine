@@ -1,0 +1,37 @@
+﻿{
+    "5ecfb3cc2852464aba35731555b59a59":  {
+                                             "entry":  "extract_functions",
+                                             "edges":  {
+                                                           "check_complexity":  [
+                                                                                    "detect_issues"
+                                                                                ],
+                                                           "detect_issues":  [
+                                                                                 "suggest_improvements"
+                                                                             ],
+                                                           "suggest_improvements":  [
+
+                                                                                    ],
+                                                           "extract_functions":  [
+                                                                                     "check_complexity"
+                                                                                 ]
+                                                       },
+                                             "nodes":  [
+                                                           {
+                                                               "name":  "extract_functions",
+                                                               "func_name":  "extract_functions"
+                                                           },
+                                                           {
+                                                               "name":  "check_complexity",
+                                                               "func_name":  "check_complexity"
+                                                           },
+                                                           {
+                                                               "name":  "detect_issues",
+                                                               "func_name":  "detect_issues"
+                                                           },
+                                                           {
+                                                               "name":  "suggest_improvements",
+                                                               "func_name":  "suggest_improvements"
+                                                           }
+                                                       ]
+                                         }
+}
